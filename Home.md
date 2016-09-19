@@ -1,4 +1,4 @@
-Welcome to the mtb wiki!
+# Welcome to the mtb wiki!
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque mi mi, elementum facilisis volutpat non, vestibulum a ex. Proin suscipit enim lacus, vitae gravida dui mattis a. Vivamus ultricies massa a mauris scelerisque feugiat. Nulla in tortor libero. Pellentesque aliquet facilisis porttitor. Sed eu lectus non dui pellentesque porttitor vel euismod diam. Vivamus quis nibh ut ipsum eleifend euismod a in augue. Sed nec elit vitae felis volutpat pharetra. Mauris ac commodo nulla. Maecenas pretium enim at diam fermentum elementum. Nullam suscipit magna nec eros finibus, non dictum ipsum blandit.
 
